@@ -3,7 +3,7 @@
 I'm an Argentinian-American from Chicago studying CS at Princeton.  I enjoy developing full-stack applications and ML for data analytics.
 
 - 🎓 **Princeton University**, BSE in Computer Science (Class of 2028)
-- ✈️ Studied abroad at **ETH Zürich** (Fall 2026)
+- ✈️ Studied abroad at **ETH Zürich** in Switzerland (Fall 2026)
 
 - 💼 Software Engineering Intern at **Sargent & Lundy** (Summer 2026), previously Software Asset Management Intern (Summer 2025)
   - 🤖 Shipped an AI-powered self-service chatbot for ~4,900 employees
